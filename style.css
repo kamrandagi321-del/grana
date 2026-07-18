@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f4f4f4;
+}
+
+.logo-box {
+    width: 200px;
+    height: 200px;
+    background: linear-gradient(135deg, #c9143c, #ff6a1a);
+    border-radius: 18px;
+    position: relative;
+    overflow: hidden;
+}
+
+.logo-shape {
+    position: absolute;
+    top: 35px;
+    left: 40px;
+    width: 100px;
+    height: 130px;
+    border: 18px solid #fff;
+    border-right: none;
+    border-radius: 70px 0 0 70px;
+    transform: rotate(0deg);
+}
+
+.logo-shape::before {
+    content: "";
+    position: absolute;
+    top: 25px;
+    left: 45px;
+    width: 70px;
+    height: 18px;
+    background: #fff;
+    border-radius: 10px;
+}
+
+.logo-shape::after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 50px;
+    width: 18px;
+    height: 70px;
+    background: #fff;
+    transform: rotate(-35deg);
+    transform-origin: top;
+    border-radius: 10px;
+}
